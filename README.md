@@ -1,5 +1,7 @@
 # Ardennes Stream Rumble
 
-Jeu de combat en arène, à 7 joueurs en ligne, pour Android.
+Jeu de combat en arène pour mobile.
 
-[Télécharger le jeu](https://github.com/Axooz08/ardennes-stream-rumble/releases/latest/download/ArdennesStreamRumble.apk)
+- Page de téléchargement : https://axooz08.github.io/ardennes-stream-rumble/telecharger.html
+- iPhone (Safari) : https://axooz08.github.io/ardennes-stream-rumble/
+- Android : https://github.com/Axooz08/ardennes-stream-rumble/releases/latest/download/ArdennesStreamRumble.apk
